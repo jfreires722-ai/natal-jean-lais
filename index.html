@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Natal de Jean e Lais</title>
+<style>
+body {
+  margin: 0;
+  background: #061b16;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+}
+h1 { color: #ffe6a0; margin-top: 30px; }
+p { color: #eee; }
+.tree {
+  margin: 35px auto;
+  width: 0;
+  height: 0;
+  border-left: 145px solid transparent;
+  border-right: 145px solid transparent;
+  border-bottom: 270px solid #16834c;
+  position: relative;
+}
+.ornament {
+  position: absolute;
+  border: 0;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  background: #d52e43;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 0 0 12px gold;
+}
+.o1 {top: 35px; left: -22px}
+.o2 {top: 90px; left: -85px}
+.o3 {top: 105px; left: 40px}
+.o4 {top: 165px; left: -115px}
+.o5 {top: 175px; left: 70px}
+.o6 {top: 220px; left: -35px}
+.star {font-size: 40px; margin-bottom: -35px}
+.trunk {
+  width: 42px;
+  height: 65px;
+  background: #8b542b;
+  margin: -1px auto;
+}
+button {cursor:pointer}
+#popup {
+  display:none;
+  position:fixed;
+  inset:0;
+  background:#000b;
+  align-items:center;
+  justify-content:center;
+}
+.message {
+  background:#fff;
+  color:#17432e;
+  padding:25px;
+  border-radius:18px;
+  width:75%;
+}
+.close {
+  background:#17683f;
+  color:white;
+  border:0;
+  padding:12px 25px;
+  border-radius:20px;
+}
+</style>
+</head>
+<body>
+<h1>🎄 Feliz Natal! 🎄</h1>
+<p>Jean ❤️ Lais</p>
+<p>Uma árvore cheia de lembranças e amor.</p>
+<div class="star">⭐</div>
+<div class="tree">
+<button class="ornament o1" onclick="openBox(1)">❤️</button>
+<button class="ornament o2" onclick="openBox(2)">🎁</button>
+<button class="ornament o3" onclick="openBox(3)">💚</button>
+<button class="ornament o4" onclick="openBox(4)">❤️</button>
+<button class="ornament o5" onclick="openBox(5)">🎄</button>
+<button class="ornament o6" onclick="openBox(6)">💗</button>
+</div>
+<div class="trunk"></div>
+<h2>Nosso primeiro Natal dessa árvore de lembranças! ❤️</h2>
+<div id="popup">
+<div class="message">
+<h2 id="title"></h2>
+<p id="text"></p>
+<button class="close" onclick="closeBox()">Fechar ❤️</button>
+</div>
+</div>
+<script>
+const messages = [
+"Cada momento com você é especial! ❤️",
+"Que Deus proteja sempre nossa história.",
+"Você é um presente muito especial na minha vida.",
+"Obrigado por fazer parte dos meus dias.",
+"Que venham muitos Natais juntos!",
+"Eu te amo, Lais! ❤️"
+];
+function openBox(n) {
+document.getElementById("title").innerText =
+"Uma lembrança nossa ❤️";
+document.getElementById("text").innerText =
+messages[n-1];
+document.getElementById("popup").style.display="flex";
+}
+function closeBox() {
+document.getElementById("popup").style.display="none";
+}
+</script>
+</body>
+</html>
