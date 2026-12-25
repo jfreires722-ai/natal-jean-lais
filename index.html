@@ -346,6 +346,15 @@ body::after {
 
 atualizarContador();
 setInterval(atualizarContador, 1000);
+  function entrarNoSite() {
+  const tela = document.getElementById("boasVindas");
+  tela.style.opacity = "0";
+  tela.style.transition = "opacity 1s ease";
+
+  setTimeout(() => {
+    tela.style.display = "none";
+  }, 1000);
+  }
   function soltarFogos() {
   const area = document.getElementById("fogos");
   const cores = ["#ff1744", "#ffeb3b", "#00e5ff", "#e040fb", "#76ff03", "#ffffff"];
