@@ -75,6 +75,40 @@ button {cursor:pointer}
   padding:12px 25px;
   border-radius:20px;
 }
+  body::before,
+body::after {
+  content: "";
+  position: fixed;
+  top: -100px;
+  left: 0;
+  width: 100%;
+  height: calc(100% + 100px);
+  pointer-events: none;
+  z-index: 5;
+  background-image:
+    radial-gradient(3px 3px at 20px 30px, white 95%, transparent),
+    radial-gradient(4px 4px at 100px 120px, white 95%, transparent),
+    radial-gradient(2px 2px at 180px 80px, white 95%, transparent),
+    radial-gradient(3px 3px at 250px 180px, white 95%, transparent);
+  background-size: 300px 300px;
+  animation: snowfall 8s linear infinite;
+  opacity: 0.8;
+}
+
+body::after {
+  background-size: 200px 200px;
+  animation-duration: 13s;
+  opacity: 0.5;
+}
+
+@keyframes snowfall {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 100px 600px;
+  }
+}
 </style>
 </head>
 <body>
