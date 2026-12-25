@@ -119,6 +119,9 @@ document.getElementById("title").innerText =
 "Uma lembrança nossa ❤️";
 document.getElementById("text").innerText =
 messages[n-1];
+  const photo = document.getElementById("photo");
+photo.src = photos[n-1];
+photo.style.display = "block";
 document.getElementById("popup").style.display="flex";
 }
 function closeBox() {
