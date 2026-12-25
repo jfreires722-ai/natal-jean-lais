@@ -255,7 +255,15 @@ function closeBox() {
 }
 
 function openLetter() {
-  document.getElementById("letterPopup").style.display = "flex";
+  const popup = document.getElementById("letterPopup");
+  const carta = popup.querySelector(".letter");
+
+  popup.style.display = "flex";
+  carta.style.animation = "none";
+
+  void carta.offsetWidth;
+
+  carta.style.animation = "abrirCarta 0.7s ease-out";
 }
 
 function closeLetter() {
