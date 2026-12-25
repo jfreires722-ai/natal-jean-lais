@@ -311,6 +311,30 @@ body::after {
 
 atualizarContador();
 setInterval(atualizarContador, 1000);
+  function soltarFogos() {
+  const area = document.getElementById("fogos");
+  const cores = ["#ff1744", "#ffeb3b", "#00e5ff", "#e040fb", "#76ff03", "#ffffff"];
+
+  for (let f = 0; f < 8; f++) {
+    setTimeout(() => {
+      const explosao = document.createElement("div");
+      explosao.className = "explosao";
+      explosao.style.left = (15 + Math.random() * 70) + "%";
+      explosao.style.top = (15 + Math.random() * 55) + "%";
+
+      for (let i = 0; i < 24; i++) {
+        const particula = document.createElement("span");
+        particula.className = "particula";
+        particula.style.background = cores[Math.floor(Math.random() * cores.length)];
+        particula.style.setProperty("--angulo", (i * 15) + "deg");
+        explosao.appendChild(particula);
+      }
+
+      area.appendChild(explosao);
+      setTimeout(() => explosao.remove(), 1400);
+    }, f * 250);
+  }
+  }
 const messages = [
   "Cada momento ao seu lado se torna especial. Sou muito feliz por ter você na minha vida! ❤️",
   "Deus sabia exatamente o que estava fazendo quando colocou você no meu caminho. Você foi um dos melhores presentes que recebi! 💗",
