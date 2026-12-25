@@ -261,6 +261,24 @@ body::after {
 </div>
 </div>
 <script>
+  function atualizarContador() {
+  const inicio = new Date(2025, 9, 21, 0, 0, 0);
+  const agora = new Date();
+
+  let diferenca = agora - inicio;
+
+  const dias = Math.floor(diferenca / 86400000);
+  const horas = Math.floor((diferenca % 86400000) / 3600000);
+  const minutos = Math.floor((diferenca % 3600000) / 60000);
+  const segundos = Math.floor((diferenca % 60000) / 1000);
+
+  document.getElementById("tempoJuntos").innerText =
+    dias + " dias, " + horas + " horas, " +
+    minutos + " minutos e " + segundos + " segundos ❤️";
+}
+
+atualizarContador();
+setInterval(atualizarContador, 1000);
 const messages = [
   "Cada momento ao seu lado se torna especial. Sou muito feliz por ter você na minha vida! ❤️",
   "Deus sabia exatamente o que estava fazendo quando colocou você no meu caminho. Você foi um dos melhores presentes que recebi! 💗",
