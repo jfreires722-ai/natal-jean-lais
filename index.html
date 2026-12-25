@@ -228,9 +228,17 @@ photo.style.display = "block";
 document.getElementById("popup").style.display="flex";
 }
 function closeBox() {
-document.getElementById("popup").style.display="none";
+  document.getElementById("popup").style.display="none";
   document.getElementById("photo").src = "";
-document.getElementById("photo").style.display = "none";
+  document.getElementById("photo").style.display = "none";
+}
+
+function openLetter() {
+  document.getElementById("letterPopup").style.display = "flex";
+}
+
+function closeLetter() {
+  document.getElementById("letterPopup").style.display = "none";
 }
 </script>
   <div id="letterButton" onclick="openLetter()">
