@@ -109,6 +109,71 @@ body::after {
     background-position: 100px 600px, 150px 670px, 80px 640px;
   }
 }
+  #letterButton {
+  position: fixed;
+  bottom: 25px;
+  right: 20px;
+  background: #b51232;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 15px;
+  text-align: center;
+  cursor: pointer;
+  z-index: 30;
+  box-shadow: 0 0 15px #ff8da5;
+  animation: pulse 2s infinite;
+}
+
+#letterButton p {
+  margin: 5px 0 0;
+  font-size: 13px;
+}
+
+#letterPopup {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.85);
+  z-index: 40;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+}
+
+.letter {
+  background: #fff4e6;
+  color: #5c2633;
+  padding: 25px;
+  border-radius: 15px;
+  max-width: 450px;
+  max-height: 80vh;
+  overflow-y: auto;
+  text-align: center;
+}
+
+.letter h2 {
+  color: #b51232;
+}
+
+.letter p {
+  line-height: 1.7;
+  text-align: left;
+}
+
+.letter button {
+  float: right;
+  background: #b51232;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+@keyframes pulse {
+  50% {
+    transform: scale(1.08);
+  }
+}
 </style>
 </head>
 <body>
