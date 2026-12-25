@@ -195,6 +195,24 @@ body::after {
 .letter {
   animation: abrirCarta 0.7s ease-out;
 }
+  @keyframes piscar {
+   0%, 100% {
+    opacity: 1;
+    box-shadow: 0 0 8px currentColor;
+  }
+  50% {
+    opacity: 0.3;
+    box-shadow: none;
+  }
+}
+
+.luz {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  animation: piscar 1.5s infinite alternate;
+}
 </style>
 </head>
 <body>
